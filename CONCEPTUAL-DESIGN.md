@@ -8,3 +8,6 @@
 |5.|DETECT THE CRUSHED PAPER CUP|
 |6.|RELEASE THE CUP|
 |7.|COLLECT THE PAPER CUP|
+
+# FUNCTION TREE
+|<img src="https://user-images.githubusercontent.com/120165939/210205457-fdcc28dc-1c9c-481d-9ee8-e41a97ff6c6a.jpeg" width="600" height="600">|
