@@ -11,3 +11,9 @@
 
 # FUNCTION TREE
 |<img src="https://user-images.githubusercontent.com/120165939/210205457-fdcc28dc-1c9c-481d-9ee8-e41a97ff6c6a.jpeg" width="600" height="600">|
+
+# SUBFUNCTION
+* FUNCTION
+* SENSING THE CUP
+* INDICATION
+* PROCESS
