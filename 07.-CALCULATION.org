@@ -111,7 +111,7 @@ Power=voltage*current
 
 |l clamp|-|-|-|0.2|----|11|2.2|----|153|
 |Nut bolts|-|-|-|0.5|----|22|12|----|153|
-
+|---|-|-|-|--|--|--|--|total emboided energy|866|
 
 
 
