@@ -105,6 +105,14 @@ Power=voltage*current
  =2Wt
 
 
+|Consumables|L|W|T|Weight(Kg)|Volume(m^3)|Quantity|Total weight(kg)|Total Volume(m^3)|Unit embioded energy(MJ\kg)|
+|Acrylic sheet|2.2|2.1|1|-------|6.93*10^-3|4|-----|6.93*10^-3|230|
+|Acrylic sheet|2.2|2.1|1.5|-----|4.62*10^3|4|------|4.62*10^-3|230|
+
+|l clamp|-|-|-|0.2|----|11|2.2|----|153|
+|Nut bolts|-|-|-|0.5|----|22|12|----|153|
+
+
 
 
 
